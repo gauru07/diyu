@@ -25,10 +25,10 @@ export const storyData: StoryData = [
               Born: January 9, 2004
             </p>
             <p className="text-base md:text-lg text-pink-300/90">
-              To the world, you're Diya. To your family, you're <span className="font-semibold text-pink-200">Khushi</span>.
+              To the world, you&apos;re Diya. To your family, you&apos;re <span className="font-semibold text-pink-200">Khushi</span>.
             </p>
             <p className="text-base md:text-lg text-pink-300/90">
-              To me, you're <span className="font-semibold text-pink-200">Buggu</span>, <span className="font-semibold text-pink-200">Baby</span>, <span className="font-semibold text-pink-200">Makhan</span>, <span className="font-semibold text-pink-200">Malayi</span>... and so much more.
+              To me, you&apos;re <span className="font-semibold text-pink-200">Buggu</span>, <span className="font-semibold text-pink-200">Baby</span>, <span className="font-semibold text-pink-200">Makhan</span>, <span className="font-semibold text-pink-200">Malayi</span>... and so much more.
             </p>
           </div>
           <p className="text-base md:text-xl text-pink-300/80 mt-4">
@@ -50,11 +50,11 @@ export const storyData: StoryData = [
           </p>
           <p className="text-base md:text-xl leading-relaxed text-pink-200/90 px-2">
             Your resilience amazes me every single day. Through every challenge, you stand tall, 
-            never letting anything break your spirit. You've shown me what true strength looks like.
+            never letting anything break your spirit. You&apos;ve shown me what true strength looks like.
           </p>
           <p className="text-base md:text-xl leading-relaxed text-pink-200/90 px-2">
-            Your strength isn't just physical—it's in your heart, your mind, and your beautiful soul. 
-            It's in the way you face adversity with grace, the way you never give up, 
+            Your strength isn&apos;t just physical—it&apos;s in your heart, your mind, and your beautiful soul. 
+            It&apos;s in the way you face adversity with grace, the way you never give up, 
             and the way you inspire everyone around you.
           </p>
         </div>
@@ -78,15 +78,15 @@ export const storyData: StoryData = [
       <div className="space-y-6 md:space-y-8">
         <div className="space-y-4 md:space-y-6 text-center">
           <p className="text-lg md:text-2xl leading-relaxed text-pink-100 px-2">
-            My <span className="font-semibold text-pink-200">Khushi</span>, family struggles, health battles, distance—you've faced it all.
+            My <span className="font-semibold text-pink-200">Khushi</span>, family struggles, health battles, distance—you&apos;ve faced it all.
           </p>
           <p className="text-base md:text-xl leading-relaxed text-pink-200/90 px-2">
             And yet, here you are, thriving. Not just surviving, but truly living. 
-            You've turned every challenge into a stepping stone.
+            You&apos;ve turned every challenge into a stepping stone.
           </p>
           <p className="text-base md:text-xl leading-relaxed text-pink-200/90 px-2">
-            Every obstacle you've overcome has made you the incredible woman you are today. 
-            I'm in awe of your journey, your strength, your spirit.
+            Every obstacle you&apos;ve overcome has made you the incredible woman you are today. 
+            I&apos;m in awe of your journey, your strength, your spirit.
           </p>
         </div>
         
@@ -118,7 +118,7 @@ export const storyData: StoryData = [
           </p>
           <p className="text-base md:text-xl leading-relaxed text-pink-200/90 px-2">
             Every mile between us only makes me realize how much you mean to me. 
-            You're worth every journey, every moment apart.
+            You&apos;re worth every journey, every moment apart.
           </p>
         </div>
         
@@ -150,7 +150,7 @@ export const storyData: StoryData = [
           </p>
           <p className="text-base md:text-xl leading-relaxed text-pink-200/90 px-2">
             On this special day—your 22nd birthday—I want you to know that you bring light to my world 
-            in ways I never imagined possible. You're my <span className="font-semibold text-pink-200">Malayi</span>, my sweetness.
+            in ways I never imagined possible. You&apos;re my <span className="font-semibold text-pink-200">Malayi</span>, my sweetness.
           </p>
         </div>
         
@@ -182,7 +182,7 @@ export const storyData: StoryData = [
       <div className="space-y-6 md:space-y-8">
         <div className="space-y-4 md:space-y-6 text-center">
           <p className="text-2xl md:text-4xl font-bold text-glow animate-glow mb-3 md:mb-4 px-2">
-            You're My Buggu 💕
+            You&apos;re My Buggu 💕
           </p>
           <p className="text-lg md:text-2xl leading-relaxed text-pink-100 px-2">
             My love, my life, my everything.
@@ -194,7 +194,7 @@ export const storyData: StoryData = [
             </p>
             <p className="text-base md:text-xl leading-relaxed text-pink-200/90">
               May this year bring you all the joy, success, and love you deserve. 
-              You've grown into such an amazing woman, and I'm so proud of you.
+              You&apos;ve grown into such an amazing woman, and I&apos;m so proud of you.
             </p>
             <p className="text-base md:text-xl leading-relaxed text-pink-200/90">
               I love you more than words can express. Always and forever. ❤️

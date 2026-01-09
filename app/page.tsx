@@ -40,7 +40,7 @@ export default function Home() {
       setConfettiTrigger(true)
       setTimeout(() => setConfettiTrigger(false), 100)
     }
-  }, [])
+  }, [currentStep])
 
   // Keyboard navigation
   useEffect(() => {

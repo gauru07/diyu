@@ -152,7 +152,7 @@ export default function CelebrationPage({ onClose, onRestart }: CelebrationPageP
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.8 }}
               >
-                <p>You're {yearText} today! 🎂</p>
+                <p>You&apos;re {yearText} today! 🎂</p>
                 <p className="text-pink-200 font-medium">
                   My <span className="text-pink-300">Buggu</span>, my <span className="text-pink-300">Baby</span>, 
                   my <span className="text-pink-300">Makhan</span>, my <span className="text-pink-300">Malayi</span>...
